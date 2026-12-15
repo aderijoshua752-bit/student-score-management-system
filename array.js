@@ -28,3 +28,19 @@ for (let i = 0; i < students.length; i++) displayStudent(students[i])
 let passedStudents = students.filter(s => s.score >= 50)    
 let failedStudents = students.filter(s => s.score < 50)
 let studentNames = students.map(s => s.name)
+
+console.log("\n=== Students Who Passed ===")
+for (let i = 0; i < passedStudents.length; i++) {
+    console.log(passedStudents[i].name + " - " + passedStudents[i].score)
+}
+
+console.log("\n=== Students Who Failed ===")
+for (let i = 0; i < failedStudents.length; i++) {
+    console.log(failedStudents[i].name + " - " + failedStudents[i].score)
+}
+
+console.log("\n=== Class Average ===")
+console.log(calculateAverage(students).toFixed(2))
+
+console.log("\n=== Student Names ===")
+console.log(studentNames)
